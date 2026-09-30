@@ -506,6 +506,12 @@ html.cursor-glow-visible .cursor-glow {
   flex-shrink: 0;
 }
 
+@media (min-width: 1400px) {
+  .app-card__cta {
+    white-space: nowrap;
+  }
+}
+
 .app-card__cta--soon {
   cursor: default;
   pointer-events: none;
