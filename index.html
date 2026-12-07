@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Baixe os aplicativos da Code Innovation Apps na Google Play Store.">
+  <meta name="description" content="Aplicativos práticos para Android da Code Innovation Apps: despesas, água, obras, sorteios, música e mais. Baixe na Google Play.">
   <meta name="theme-color" content="#0a0e2e">
-  <title>Code Innovation Apps</title>
+  <title>Code Innovation Apps — Aplicativos para o seu dia a dia</title>
   <link rel="icon" href="assets/images/fav-icon.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/images/fav-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,160 +14,27 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="bg-effects" aria-hidden="true">
-    <span class="bg-effects__orb bg-effects__orb--1"></span>
-    <span class="bg-effects__orb bg-effects__orb--2"></span>
-    <span class="bg-effects__orb bg-effects__orb--3"></span>
-  </div>
+  <div class="ambient" aria-hidden="true"></div>
   <div class="cursor-glow" aria-hidden="true"></div>
 
-  <header class="site-header">
-    <img
-      class="site-header__logo"
-      src="assets/images/code-innovation-apps-img.png"
-      alt="Code Innovation Apps"
-      width="300"
-      height="auto"
-    >
-    <h1 class="site-header__title" data-glass-text>Baixe nossos aplicativos</h1>
-    <p class="site-header__subtitle" data-glass-text>Ferramentas práticas para o seu dia a dia,<br>disponíveis na Play Store.</p>
+  <header class="hero">
+    <img class="hero__logo" src="assets/images/code-innovation-apps-img.png" alt="Code Innovation Apps" width="260">
+    <h1 class="hero__title"><span class="nb">Apps que melhoram sua vida.</span><br>Ferramentas práticas para<br>o seu dia a dia.</h1>
+    <p class="hero__text">Controlar gastos, cuidar do seu smartphone, beber água, calcular uma obra, sortear um nome, ouvir música. Cada aplicativo faz uma coisa bem feita.</p>
   </header>
 
-  <main class="apps-grid" aria-label="Aplicativos">
-    <article class="app-card">
-      <img
-        class="app-card__icon"
-        src="assets/images/expenses-icon.png"
-        alt=""
-        width="110"
-        height="110"
-      >
-      <h2 class="app-card__title">Minhas Despesas</h2>
-      <a
-        class="app-card__cta"
-        href="https://play.google.com/store/apps/details?id=br.com.codeinnovationapps.expenses"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <svg class="app-card__cta-icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
-          <path d="M3 20.5V3.5C3 2.91 3.54 2.5 4.07 2.91L20.07 11.41C20.62 11.74 20.62 12.47 20.07 12.8L4.07 21.3C3.54 21.71 3 21.29 3 20.5Z"/>
-        </svg>
-        Baixar na Play Store
-      </a>
-    </article>
+  <nav class="dock" aria-label="Aplicativos"><ul id="dock"></ul></nav>
 
-    <article class="app-card">
-      <img
-        class="app-card__icon"
-        src="assets/images/speaker-cleaner-icon.png"
-        alt=""
-        width="110"
-        height="110"
-      >
-      <h2 class="app-card__title">Limpador de Som</h2>
-      <a
-        class="app-card__cta"
-        href="https://play.google.com/store/apps/details?id=br.com.codeinnovationapps.speaker_cleaner"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <svg class="app-card__cta-icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
-          <path d="M3 20.5V3.5C3 2.91 3.54 2.5 4.07 2.91L20.07 11.41C20.62 11.74 20.62 12.47 20.07 12.8L4.07 21.3C3.54 21.71 3 21.29 3 20.5Z"/>
-        </svg>
-        Baixar na Play Store
-      </a>
-    </article>
+  <main id="apps"></main>
 
-    <article class="app-card">
-      <img
-        class="app-card__icon"
-        src="assets/images/drink-water-icon.png"
-        alt=""
-        width="110"
-        height="110"
-      >
-      <h2 class="app-card__title">Beba Água</h2>
-      <a
-        class="app-card__cta"
-        href="https://play.google.com/store/apps/details?id=br.com.codeinnovationapps.drink_water"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <svg class="app-card__cta-icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
-          <path d="M3 20.5V3.5C3 2.91 3.54 2.5 4.07 2.91L20.07 11.41C20.62 11.74 20.62 12.47 20.07 12.8L4.07 21.3C3.54 21.71 3 21.29 3 20.5Z"/>
-        </svg>
-        Baixar na Play Store
-      </a>
-    </article>
+  <footer class="footer">
+    <img src="assets/images/code-innovation-apps-img.png" alt="Code Innovation Apps" width="150">
+    <ul id="footer-links"></ul>
+    <p>© <span id="year"></span> Code Innovation Apps. Google Play é uma marca da Google LLC.</p>
+  </footer>
 
-    <article class="app-card">
-      <img
-        class="app-card__icon"
-        src="assets/images/obrasmart-icon.png"
-        alt=""
-        width="110"
-        height="110"
-      >
-      <h2 class="app-card__title">ObraSmart</h2>
-      <a
-        class="app-card__cta"
-        href="https://play.google.com/store/apps/details?id=br.com.codeinnovationapps.obrasmart"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <svg class="app-card__cta-icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
-          <path d="M3 20.5V3.5C3 2.91 3.54 2.5 4.07 2.91L20.07 11.41C20.62 11.74 20.62 12.47 20.07 12.8L4.07 21.3C3.54 21.71 3 21.29 3 20.5Z"/>
-        </svg>
-        Baixar na Play Store
-      </a>
-    </article>
-
-    <article class="app-card">
-      <img
-        class="app-card__icon"
-        src="assets/images/easy-raffle-icon.png"
-        alt=""
-        width="110"
-        height="110"
-      >
-      <h2 class="app-card__title">Sorteio Fácil</h2>
-      <a
-        class="app-card__cta"
-        href="https://play.google.com/store/apps/details?id=br.com.codeinnovationapps.easy_raffle"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <svg class="app-card__cta-icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
-          <path d="M3 20.5V3.5C3 2.91 3.54 2.5 4.07 2.91L20.07 11.41C20.62 11.74 20.62 12.47 20.07 12.8L4.07 21.3C3.54 21.71 3 21.29 3 20.5Z"/>
-        </svg>
-        Baixar na Play Store
-      </a>
-    </article>
-
-    <article class="app-card">
-      <img
-        class="app-card__icon"
-        src="assets/images/music-player-icon.png"
-        alt=""
-        width="110"
-        height="110"
-      >
-      <h2 class="app-card__title">Music Player</h2>
-      <a
-        class="app-card__cta"
-        href="https://play.google.com/store/apps/details?id=br.com.codeinnovationapps.music_player"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <svg class="app-card__cta-icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
-          <path d="M3 20.5V3.5C3 2.91 3.54 2.5 4.07 2.91L20.07 11.41C20.62 11.74 20.62 12.47 20.07 12.8L4.07 21.3C3.54 21.71 3 21.29 3 20.5Z"/>
-        </svg>
-        Baixar na Play Store
-      </a>
-    </article>
-
-  </main>
+  <noscript><p style="padding:2rem;text-align:center">Ative o JavaScript para ver a lista de aplicativos.</p></noscript>
   <script src="cursor.js" defer></script>
-  <script src="text-glass.js" defer></script>
+  <script src="app.js" defer></script>
 </body>
 </html>
